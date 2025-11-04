@@ -1,0 +1,84 @@
+ 
+body{
+    background-image: url(استوديو.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 0px;
+    margin: 0px;
+    color: white;
+}
+.nav{
+
+    font-size: x-large;
+    background-color: rgb(231, 157, 52);
+    border-radius: 20%;
+    padding: 20px;
+    margin: 0;
+   text-align: center;
+   color:#000;
+}
+#Studes{
+    color: #f4ebeb;
+    text-align: center;
+   
+    border-radius: 20px;
+    margin: 100px;
+    padding:10px ;}
+.imgs{
+   display:flex;
+   justify-content: center;
+   border-radius:30px;
+    margin: 100px;
+}
+.img{
+    border-radius:30px;
+    margin: 20px;
+    padding: 100px;
+}
+#latest{color: rgb(18, 20, 20);
+   padding: 20px;
+   margin: 100px;
+   border-radius: 20bx;
+  text-align: center;
+}
+#team{
+    padding: 20px;
+    margin: 100px;;
+    text-align: center;
+    color: #ea2a2a;
+    justify-content: center;
+    font-size: larger;
+  
+    border-radius: 10px;
+}
+
+.imgess{
+     display: flex;
+     justify-content: center;
+     color: rgb(113, 58, 14);
+}
+#about{
+    background-color: rgb(125, 151, 118);
+   
+    color: #083551;
+    font-size: larger;
+    margin: 100px;
+    border-radius: 10px;
+}
+#contact{
+  list-style-position: inside;
+    background-color: #8aae8d;
+    text-align: center;
+   font-size: larger;
+   color: #9c6025;
+   padding: 20px;
+   margin: 100px;
+border-radius: 50%;}
+
+
+
+
+
+   
